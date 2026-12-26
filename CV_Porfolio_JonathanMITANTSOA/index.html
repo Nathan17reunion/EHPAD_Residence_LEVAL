@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bienvenue | Prénom Nom, santé</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<script>
+document.getElementById("langue").addEventListener("change", function () {
+  const page = "https://votrepseudo.github.io" + location.pathname;
+  location.href = this.value === "fr"
+    ? page
+    : "https://translate.google.com/translate?sl=fr&tl=" + this.value + "&u=" + encodeURIComponent(page);
+});
+</script>
+<body>
+<nav><a class="logo" href="index.html"><img src="logo.png" alt=""><span>Agence Mitantsoa</span></a><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="actualites.html">Actualités</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+
+<header>
+  <p class="salut">Bonjour et bienvenue</p>
+  <h1>Je suis Prénom Nom, étudiant en santé</h1>
+  <p>Découvrez mon parcours, mes projets et ce que j’apprends au fil des mois.</p>
+  <a class="btn" href="contact.html">Me proposer une opportunité</a>
+</header>
+
+<section aria-label="Actualités">
+  <h2>Quoi de neuf ?</h2>
+  <div class="defile"><div class="piste" id="piste"></div></div>
+</section>
+
+<section class="apropos">
+  <h2>Pourquoi ce site ?</h2>
+  <div class="formes">
+    <article class="f1"><h3>Bienvenue</h3><p>Un espace pour faire connaissance avec moi et mon univers : la santé.</p></article>
+    <article class="f2"><h3>Ce que vous y trouverez</h3><p>Mon CV, mes travaux d’études, mes formations et mes réflexions.</p></article>
+    <article class="f3"><h3>Mon objectif</h3><p>Progresser et trouver un stage ou un emploi où apprendre et me rendre utile.</p></article>
+  </div>
+</section>
+
+<footer>
+  <div><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="actualites.html">Actualités</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+  <p>© 2026 Prénom Nom. Site créé par Prénom Nom.</p>
+</footer>
+<script src="actualites.js"></script>
+<script src="langue.js"></script>
+</body>
+</html>
