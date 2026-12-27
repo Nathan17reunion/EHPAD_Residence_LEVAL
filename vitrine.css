@@ -1,0 +1,6 @@
+.accroche{max-width:62ch;margin:0 auto 32px;text-align:center;font-size:1.15rem}
+.atouts{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+.atouts article{flex:1 1 240px;max-width:320px;text-align:center;padding:28px 22px;border:2px solid #cfe8d8;border-radius:60px 12px}
+.atouts svg{width:120px;height:120px}
+.atouts h3,.appel h3{color:#0b5c8a}
+.appel{margin-top:40px;padding:32px 20px;text-align:center;background:#cfe8d8;border-radius:12px 70px}
