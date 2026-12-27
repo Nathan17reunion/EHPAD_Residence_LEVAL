@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opportunités | Agence Mitantsoa</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.intro{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:center}
+.intro svg{width:min(320px,90%)}
+.etapes{display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+.etapes div{width:220px;height:220px;padding:30px;display:flex;flex-direction:column;justify-content:center;text-align:center;background:#cfe8d8}
+.etapes div:nth-child(1){border-radius:50%}
+.etapes div:nth-child(2){background:#d5f4f2;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.etapes div:nth-child(3){border-radius:110px 110px 20px 20px}
+form{background:#fff;border:2px solid #cfe8d8;border-radius:50px 12px;padding:28px}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="index.html"><img src="logo.png" alt=""><span>Agence Mitantsoa</span></a><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="actualites.html">Actualités</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+
+<header>
+  <p class="salut">Merci de votre intérêt</p>
+  <h1>Proposez-moi une opportunité</h1>
+  <p>Stage, alternance ou emploi en santé.</p>
+</header>
+
+<section class="intro">
+  <svg viewBox="0 0 320 240" role="img" aria-label="Illustration d’une mallette médicale">
+    <path d="M40 130C20 50 120 0 200 30s130 100 60 160S60 220 40 130z" fill="#cfe8d8"/>
+    <path d="M128 85V65q0-10 10-10h44q10 0 10 10v20" fill="none" stroke="#0b5c8a" stroke-width="10"/>
+    <rect x="80" y="82" width="160" height="112" rx="18" fill="#0b5c8a"/>
+    <path d="M148 110h24v18h18v24h-18v18h-24v-18h-18v-24h18z" fill="#fff"/>
+    <path d="M20 205h80l12-24 16 40 12-16h160" fill="none" stroke="#0fb5ae" stroke-width="5"/>
+  </svg>
+</section>
+
+<section>
+  <h2>Comment ça se passe ?</h2>
+  <div class="etapes">
+    <div><strong>1. Écrivez-moi</strong>Décrivez votre proposition.</div>
+    <div><strong>2. Je réponds</strong>Je reviens vers vous.</div>
+    <div><strong>3. Échangeons</strong>Nous fixons un rendez-vous.</div>
+  </div>
+</section>
+
+<section>
+  <h2>Votre proposition</h2>
+  <!-- Remplacez VOTRE_CODE par le code de votre formulaire Formspree -->
+  <form action="https://formspree.io/f/VOTRE_CODE" method="POST" style="max-width:520px;margin:auto;display:grid;gap:14px;font-weight:600">
+    <label>Votre nom<br><input name="nom" required style="width:100%;padding:10px;font:inherit"></label>
+    <label>Votre e-mail<br><input type="email" name="email" required style="width:100%;padding:10px;font:inherit"></label>
+    <label>Structure<br><input name="structure" style="width:100%;padding:10px;font:inherit"></label>
+    <label>Type d’opportunité<br><select name="type" style="width:100%;padding:10px;font:inherit"><option>Stage</option><option>Alternance</option><option>Emploi</option><option>Autre</option></select></label>
+    <label>Message (poste, lieu, dates)<br><textarea name="message" rows="6" required style="width:100%;padding:10px;font:inherit"></textarea></label>
+    <p style="font-weight:400;margin:0">Ces informations sont transmises via Formspree et servent uniquement à vous répondre.</p>
+    <button class="btn" type="submit" style="border:0;font:inherit;font-weight:700;cursor:pointer">Envoyer ma proposition</button>
+  </form>
+</section>
+
+<footer>
+  <div><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="actualites.html">Actualités</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+  <p>© 2026 Jonathan Mitantsoa. Site créé par Jonathan Mitantsoa.</p>
+</footer>
+<script src="langue.js"></script>
+</body>
+</html>
