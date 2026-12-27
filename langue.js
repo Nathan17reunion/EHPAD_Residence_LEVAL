@@ -1,13 +1,13 @@
 // Bouton de langue, commun à toutes les pages.
-// Pour ajouter une langue, ajoutez une ligne [code, nom].
 (function () {
+  const SITE = "nathan17reunion.github.io";
   const LANGUES = [
     ["fr", "Français"], ["en", "English"], ["zh-CN", "中文"], ["hi", "हिन्दी"],
     ["es", "Español"], ["ar", "العربية"], ["bn", "বাংলা"], ["pt", "Português"],
   ];
   const nav = document.querySelector("nav");
-  // Pas de bouton sur la version déjà traduite par Google
-  if (!nav || location.hostname.endsWith("translate.goog")) return;
+  if (!nav) return;
+  document.querySelectorAll("#langue").forEach((ancien) => ancien.remove());
 
   const menu = document.createElement("select");
   menu.id = "langue";
@@ -18,9 +18,16 @@
   for (const [code, nom] of LANGUES) menu.add(new Option(nom, code));
 
   menu.addEventListener("change", () => {
-    if (menu.value === "fr") return;
-    location.href = "https://translate.google.com/translate?sl=fr&tl=" +
-      menu.value + "&u=" + encodeURIComponent(location.href);
+    if (location.protocol === "file:") {
+      alert("La traduction fonctionne seulement sur le site en ligne.");
+      return;
+    }
+    const chemin = location.pathname;
+    location.href = menu.value === "fr"
+      ? "https://" + SITE + chemin
+      : "https://" + SITE.replace(/-/g, "--").replace(/\./g, "-") + ".translate.goog" +
+        chemin + "?_x_tr_sl=fr&_x_tr_tl=" + menu.value + "&_x_tr_hl=fr";
   });
   nav.append(menu);
 })();
+
