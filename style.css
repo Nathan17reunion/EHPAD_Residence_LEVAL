@@ -87,7 +87,7 @@ header{padding-top:40px}
 
 /* Grand logo en filigrane, derrière le contenu */
 .page-opp::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background:url("Photos_Other/Logo_Nathan.png") center/min(80vw,650px) no-repeat;opacity:.08}
+  background:url("Photos_Other/Logo_Nathan.png") center/min(80vw,650px) no-repeat;opacity:.5}
 
 /* Bouton retour */
 .agg-back{margin:0 0 1.2rem;text-align:left}
