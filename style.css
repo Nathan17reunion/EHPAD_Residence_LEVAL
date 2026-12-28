@@ -84,3 +84,7 @@ header{padding-top:40px}
 }
 .logo span { color: var(--color-ochre); }
 .logo:hover { color: var(--color-green-dark); }
+
+.agg-back { margin: 0 0 1.2rem; }
+.agg-back a { color: var(--color-ochre-soft); }
+.agg-back a:hover { color: var(--color-cream); }
