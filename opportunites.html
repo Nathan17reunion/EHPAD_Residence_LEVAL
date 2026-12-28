@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Opportunités | Agence Mitantsoa</title>
 <link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/png" href="Photos_Other/Favicon_Nathan.png">
 <style>
 .intro{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:center}
 .intro svg{width:min(320px,90%)}
@@ -19,7 +18,7 @@ form{background:#fff;border:2px solid #cfe8d8;border-radius:50px 12px;padding:28
 </head>
 <body class="page-opp">
 <nav><a class="logo" href="index.html"><img src="Photos_Other/Logo_Nathan.png" alt=""><span>Jonathan Mitantsoa</span></a><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="actualites.html">Actualités</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
-  
+
 <header>
   <p class="agg-back"><a href="index.html">← Retour à l’accueil</a></p>
   <p class="salut">Merci de votre intérêt</p>
@@ -48,17 +47,28 @@ form{background:#fff;border:2px solid #cfe8d8;border-radius:50px 12px;padding:28
 
 <section>
   <h2>Votre proposition</h2>
-  <!-- Remplacez VOTRE_CODE par le code de votre formulaire Formspree -->
-  <form action="https://formspree.io/f/xyejlrqz" method="POST" style="max-width:520px;margin:auto;display:grid;gap:14px;font-weight:600">
-    <label>Votre nom<br><input name="nom" required style="width:100%;padding:10px;font:inherit"></label>
-    <label>Votre e-mail<br><input type="email" name="email" required style="width:100%;padding:10px;font:inherit"></label>
-    <label>Structure<br><input name="structure" style="width:100%;padding:10px;font:inherit"></label>
-    <label>Type d’opportunité<br><select name="type" style="width:100%;padding:10px;font:inherit"><option>Stage</option><option>Alternance</option><option>Emploi</option><option>Autre</option></select></label>
-    <label>Message (poste, lieu, dates)<br><textarea name="message" rows="6" required style="width:100%;padding:10px;font:inherit"></textarea></label>
-    <p style="font-weight:400;margin:0">Ces informations sont transmises via Formspree et servent uniquement à vous répondre.</p>
+  <form id="opp" style="max-width:520px;margin:auto;display:grid;gap:14px;font-weight:600">
+    <label>Civilité<br><select name="civilite"><option>M.</option><option>Mme</option><option>Mlle</option><option>Mx</option></select></label>
+    <label>Prénom<br><input name="prenom" required maxlength="50"></label>
+    <label>Nom<br><input name="nom" required maxlength="50"></label>
+    <label>E-mail<br><input type="email" name="email" required maxlength="100"></label>
+    <label>Téléphone (10 chiffres)<br>
+      <select name="indicatif" style="width:35%"><option value="+33">France +33</option><option value="+262">Réunion +262</option><option value="+261">Madagascar +261</option><option value="+32">Belgique +32</option><option value="+41">Suisse +41</option></select>
+      <input type="tel" name="telephone" required inputmode="numeric" maxlength="10" pattern="0[0-9]{9}" title="10 chiffres commençant par 0" style="width:62%">
+    </label>
+    <label>Structure<br><input name="structure" maxlength="100"></label>
+    <label>Type d’opportunité<br><select name="type"><option>Stage</option><option>Alternance</option><option>Emploi</option><option>Autre</option></select></label>
+    <label>Message (poste, lieu, dates)<br><textarea name="message" rows="6" required maxlength="3000"></textarea></label>
+    <input name="site_web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+    <label style="font-weight:400"><input type="checkbox" required style="width:auto"> J’accepte que ces informations soient enregistrées (Google) pour me recontacter. Elles sont conservées 12 mois au maximum et supprimées sur demande.</label>
+    <div class="g-recaptcha" data-sitekey="VOTRE_CLE_DU_SITE"></div>
     <button class="btn" type="submit" style="border:0;font:inherit;font-weight:700;cursor:pointer">Envoyer ma proposition</button>
+    <p id="retour" role="status"></p>
   </form>
 </section>
+<style>#opp input,#opp select,#opp textarea{width:100%;padding:10px;font:inherit}</style>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script src="formulaire.js"></script>
 
 <footer>
   <div><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="actualites.html">Actualités</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
