@@ -1,4 +1,4 @@
-const URL_CONTACT = "COLLEZ_ICI_LA_NOUVELLE_URL_EXEC";
+const URL_CONTACT = "https://script.google.com/macros/s/AKfycbwhP21aN8DS81iK9Vk_HyA25CU6e5Tox3YDk9y_uLWOtu8vesPQYtfA9VyKZx0Nrn3Lbw/exec";
 const aujourdhui = new Date().toLocaleDateString("sv");
 document.querySelector('[name="naissance"]').max = aujourdhui;
 document.querySelector('[name="date_rdv"]').min = aujourdhui;
