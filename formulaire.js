@@ -1,4 +1,4 @@
-const URL_SCRIPT = "COLLEZ_ICI_L_URL_DE_VOTRE_APPLICATION_WEB";
+const URL_SCRIPT = "https://script.google.com/macros/s/AKfycbw4unb21H6ISvNr6Lrc4lT_2RW2rr7LtX0VA5ZK31H4KL7JFtqW_aghEDZs_O-HFrNr/exec";
 const form = document.getElementById("opp");
 const retour = document.getElementById("retour");
 
