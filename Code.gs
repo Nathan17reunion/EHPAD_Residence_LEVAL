@@ -1,5 +1,5 @@
 // À coller dans Google Sheets > Extensions > Apps Script (PAS sur GitHub)
-const MON_EMAIL = "votre.adresse@example.com";
+const MON_EMAIL = "jrayan.mitantsoanyhaja@gmail.com";
 
 function doPost(e) {
   const d = e.parameter;
