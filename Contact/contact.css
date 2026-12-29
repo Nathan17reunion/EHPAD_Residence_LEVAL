@@ -1,0 +1,16 @@
+main{background:linear-gradient(160deg,#e3f3ea,#d5f4f2 50%,#dcebf7);padding:20px 0 56px}
+.duo,.rdv{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:36px;padding:36px 5vw 0}
+.duo>*{flex:1 1 300px;max-width:520px}
+.bulle{aspect-ratio:1;display:grid;place-items:center;background:#fff;border-radius:58% 42% 50% 50%/45% 52% 48% 55%}
+.bulle img{width:70%}
+.boite{display:grid;gap:12px;background:#fff;padding:36px 28px;border-radius:70px 14px;box-shadow:0 12px 34px #0b5c8a22;font-weight:600}
+.rdv .boite{width:100%;max-width:640px;border-radius:14px 70px;border-top:6px solid #0fb5ae}
+.boite h1,.boite h2{color:#0b5c8a;margin:0;font-size:1.8rem}
+.boite input,.boite select,.boite textarea{display:block;width:100%;padding:10px;font:inherit;border:1px solid #9cc;border-radius:8px}
+.boite .accord{font-weight:400}
+.boite .accord input{display:inline;width:auto}
+.boite .piege{position:absolute;left:-9999px}
+.boite button{border:0;font:inherit;font-weight:700;cursor:pointer}
+.carte-lieu iframe{width:100%;height:340px;border:0;border-radius:90px 14px 90px 14px}
+.partenaire{text-align:center;background:#fff;padding:28px;border-radius:170px 170px 24px 24px}
+.partenaire img{max-width:70%;max-height:220px}

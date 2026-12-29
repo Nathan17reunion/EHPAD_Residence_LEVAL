@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Me proposer une opportunité | Agence Mitantsoa</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="contact.css">
+</head>
+<body>
+<nav><a class="logo" href="index.html"><img src="Photos_Other/Logo_Nathan.png" alt=""><span>Jonathan Mitantsoa</span></a><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="actualites.html">Actualités</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+
+<main>
+<section class="duo">
+  <div class="bulle"><img src="Photos_Other/Logo_Nathan.png" alt="Logo de Jonathan Mitantsoa"></div>
+  <form class="boite" data-type="Contact">
+      <h1>Contactez-moi</h1>
+      <label>Civilité<select name="civilite" required><option value="">Choisir</option><option>M.</option><option>Mme</option><option>Mx</option></select></label>
+      <label>Nom<input name="nom" required maxlength="50"></label>
+      <label>Prénom<input name="prenom" required maxlength="50"></label>
+      <label>E-mail<input type="email" name="email" required maxlength="100"></label>
+      <label>Téléphone<input type="tel" name="telephone" required pattern="\+?[0-9 ]{10,17}" title="10 chiffres ou format international"></label>
+      <label>Date de naissance<input type="date" name="naissance" required></label>
+      <label>Objet<input name="objet" required maxlength="120"></label>
+      <label>Message (facultatif)<textarea name="message" rows="5" maxlength="3000"></textarea></label>
+      <input name="site_web" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="accord"><input type="checkbox" required> J’accepte l’enregistrement de ces données (Google) pour être recontacté. Conservation : 12 mois, suppression sur demande.</label>
+      <div class="g-recaptcha" data-sitekey="VOTRE_CLE_DU_SITE"></div>
+      <button class="btn">Envoyer</button>
+      <p role="status"></p>
+  </form>
+</section>
+
+<section class="rdv">
+  <form class="boite" data-type="Rendez-vous">
+      <h2>Prendre rendez-vous</h2>
+      <label>Nom<input name="nom" required maxlength="50"></label>
+      <label>Prénom<input name="prenom" required maxlength="50"></label>
+      <label>E-mail<input type="email" name="email" required maxlength="100"></label>
+      <label>Téléphone<input type="tel" name="telephone" required pattern="\+?[0-9 ]{10,17}" title="10 chiffres ou format international"></label>
+      <label>Mode<select name="mode" required><option value="">Choisir</option><option>Téléphonique</option><option>Visioconférence</option><option>En personne</option></select></label>
+      <label>Date souhaitée<input type="date" name="date_rdv" required></label>
+      <label>Heure souhaitée (heure de mon lieu)<input type="time" name="heure_rdv" required></label>
+      <input name="site_web" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="accord"><input type="checkbox" required> J’accepte l’enregistrement de ces données (Google) pour être recontacté. Conservation : 12 mois, suppression sur demande.</label>
+      <div class="g-recaptcha" data-sitekey="VOTRE_CLE_DU_SITE"></div>
+      <button class="btn">Demander ce rendez-vous</button>
+      <p role="status"></p>
+  </form>
+</section>
+
+<section class="duo">
+  <div class="carte-lieu"><iframe title="Ma localisation" loading="lazy" src="https://www.google.com/maps?q=VOTRE_VILLE&output=embed"></iframe></div>
+  <div class="partenaire"><h2>Mon partenaire</h2><img src="Photos_Other/Agence_Mitantsoa.png" alt="Logo Agence Mitantsoa"></div>
+</section>
+</main>
+
+<footer>
+  <div><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="actualites.html">Actualités</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div>
+  <p>© 2026 Jonathan Mitantsoa. Site créé par Jonathan Mitantsoa.</p>
+</footer>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script src="contact.js"></script>
+<script src="langue.js"></script>
+</body>
+</html>
