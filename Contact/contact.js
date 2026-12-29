@@ -24,6 +24,7 @@ document.querySelectorAll("form[data-type]").forEach((form, numero) => {
       const res = await (await fetch(URL_CONTACT, { method: "POST", body: donnees })).json();
       retour.textContent = res.message;
       if (res.ok) form.reset();
+        form.dispatchEvent(new Event("envoye"));
     } catch {
       retour.textContent = "Envoi non confirmé. Réessayez plus tard.";
     }
