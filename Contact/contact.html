@@ -40,8 +40,8 @@
       <label>E-mail<input type="email" name="email" required maxlength="100"></label>
       <label>Téléphone<input type="tel" name="telephone" required pattern="\+?[0-9 ]{10,17}" title="10 chiffres ou format international"></label>
       <label>Mode<select name="mode" required><option value="">Choisir</option><option>Téléphonique</option><option>Visioconférence</option><option>En personne</option></select></label>
-      <label>Date souhaitée<input type="date" name="date_rdv" required></label>
-      <label>Heure souhaitée (heure de mon lieu)<input type="time" name="heure_rdv" required></label>
+      <div id="agenda"></div>
+      <input type="hidden" name="date_rdv"><input type="hidden" name="heure_rdv">
       <input name="site_web" class="piege" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="accord"><input type="checkbox" required> J’accepte l’enregistrement de ces données (Google) pour être recontacté. Conservation : 12 mois, suppression sur demande.</label>
       <div class="g-recaptcha" data-sitekey="6LeqLVQuAAAAAEdv-GW95mMuYsTv7Gdzz3lUgmuT"></div>
@@ -63,5 +63,6 @@
 <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 <script src="contact.js"></script>
 <script src="../langue.js"></script>
+<script src="agenda.js"></script>
 </body>
 </html>
