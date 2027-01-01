@@ -1,0 +1,32 @@
+.page-cv{background:linear-gradient(135deg,#e3f3ea,#d5f4f2 50%,#dcebf7)}
+.page-cv header{padding:24px 4vw 44px}
+.page-cv header p{max-width:75ch;margin:8px auto 14px}
+.page-cv h1{font-size:clamp(1.6rem,4vw,2.6rem);max-width:none}
+.grille-cv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));grid-auto-flow:dense;gap:14px;padding:18px 2vw}
+.grille-cv article{background:#fff;padding:20px 24px;box-shadow:0 6px 18px #0b5c8a1c}
+.grille-cv h2{margin:0 0 8px;font-size:1.25rem;text-align:left}
+.grille-cv h2::after{margin:4px 0;width:46px}
+.grille-cv ul{margin:6px 0;padding-left:18px}
+.large{grid-column:1/-1}
+.large{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.large h2{grid-column:1/-1}
+.poste{border-left:4px solid #0fb5ae;padding-left:12px}
+.poste h3{margin:0;font-size:1.05rem}
+.poste small{color:#08736f;font-weight:700}
+.f1{border-radius:44px 10px 30px 10px}
+.f2{border-radius:10px 48px 10px 30px}
+.f3{border-radius:30px 30px 60px 10px}
+.f4{border-radius:60px 14px 14px 44px}
+.page-cv footer{margin-top:0}
+/* Bulles au logo, placées DERRIÈRE le contenu */
+.bulles{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bulles i{position:absolute;width:80px;height:80px;border-radius:50%;border:2px solid #0fb5ae;background:#ffffffb0 url("Photos_Other/Logo_Nathan.png") center/65% no-repeat;opacity:.5;animation:flotte 22s ease-in-out infinite alternate}
+.bulles i:nth-child(1){left:2%;top:20%}
+.bulles i:nth-child(2){left:85%;top:10%;animation-duration:28s}
+.bulles i:nth-child(3){left:45%;top:80%;animation-name:flotte2}
+.bulles i:nth-child(4){left:15%;top:70%;width:55px;height:55px;animation-duration:18s}
+.bulles i:nth-child(5){left:70%;top:55%;animation-name:flotte2;animation-duration:32s}
+.bulles i:nth-child(6){left:55%;top:30%;width:60px;height:60px}
+@keyframes flotte{to{transform:translate(28vw,-35vh)}}
+@keyframes flotte2{to{transform:translate(-35vw,-45vh)}}
+@media (prefers-reduced-motion:reduce){.bulles{display:none}}
