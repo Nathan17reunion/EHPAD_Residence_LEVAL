@@ -19,7 +19,7 @@
 .f4{border-radius:60px 14px 14px 44px}
 .page-cv footer{margin-top:0}
 /* Bulles au logo, placées DERRIÈRE le contenu */
-.bulles{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+/*.bulles{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .bulles i{position:absolute;width:80px;height:80px;border-radius:50%;border:2px solid #0fb5ae;background:#ffffffb0 url("Photos_Other/Logo_Nathan.png") center/65% no-repeat;opacity:.5;animation:flotte 22s ease-in-out infinite alternate}
 .bulles i:nth-child(1){left:2%;top:20%}
 .bulles i:nth-child(2){left:85%;top:10%;animation-duration:28s}
@@ -29,4 +29,120 @@
 .bulles i:nth-child(6){left:55%;top:30%;width:60px;height:60px}
 @keyframes flotte{to{transform:translate(28vw,-35vh)}}
 @keyframes flotte2{to{transform:translate(-35vw,-45vh)}}
-@media (prefers-reduced-motion:reduce){.bulles{display:none}}
+@media (prefers-reduced-motion:reduce){.bulles{display:none}} */
+
+/* Sphères 3D flottantes avec logo */
+.bulles {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.bulles i {
+    position: absolute;
+    display: block;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+
+    /* Volume 3D */
+    background:
+        radial-gradient(
+            circle at 30% 25%,
+            #ffffff 0%,
+            #dffffd 12%,
+            #75dcd5 35%,
+            #0fb5ae 65%,
+            #087b78 100%
+        );
+
+    border: 1px solid #ffffffaa;
+
+    /* Logo au centre */
+    background-image:
+        url("Photos_Other/Logo_Nathan.png"),
+        radial-gradient(
+            circle at 30% 25%,
+            #ffffff 0%,
+            #dffffd 12%,
+            #75dcd5 35%,
+            #0fb5ae 65%,
+            #087b78 100%
+        );
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 48%, cover;
+
+    /* Reflets et profondeur */
+    box-shadow:
+        inset -8px -10px 18px #006d6a55,
+        inset 5px 5px 12px #ffffffcc,
+        0 8px 20px #087b7830;
+
+    opacity: .65;
+
+    animation: flotte 22s ease-in-out infinite alternate;
+}
+
+/* Positionnement des sphères */
+.bulles i:nth-child(1) {
+    left: 2%;
+    top: 20%;
+}
+
+.bulles i:nth-child(2) {
+    left: 85%;
+    top: 10%;
+    animation-duration: 28s;
+}
+
+.bulles i:nth-child(3) {
+    left: 45%;
+    top: 80%;
+    animation-name: flotte2;
+}
+
+.bulles i:nth-child(4) {
+    left: 15%;
+    top: 70%;
+    width: 55px;
+    height: 55px;
+    animation-duration: 18s;
+}
+
+.bulles i:nth-child(5) {
+    left: 70%;
+    top: 55%;
+    animation-name: flotte2;
+    animation-duration: 32s;
+}
+
+.bulles i:nth-child(6) {
+    left: 55%;
+    top: 30%;
+    width: 60px;
+    height: 60px;
+}
+
+/* Animation de flottement */
+@keyframes flotte {
+    to {
+        transform: translate(28vw, -35vh) rotate(180deg);
+    }
+}
+
+@keyframes flotte2 {
+    to {
+        transform: translate(-35vw, -45vh) rotate(-180deg);
+    }
+}
+
+/* Accessibilité */
+@media (prefers-reduced-motion: reduce) {
+    .bulles {
+        display: none;
+    }
+}
