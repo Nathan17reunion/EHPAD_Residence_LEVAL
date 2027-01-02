@@ -62,7 +62,7 @@
 
     /* Logo au centre */
     background-image:
-        url("Photos_Other/Logo_Nathan.png"),
+        url("../Photos_Other/Logo_Nathan.png"),
         radial-gradient(
             circle at 30% 25%,
             #ffffff 0%,
