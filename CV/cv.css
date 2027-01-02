@@ -146,3 +146,24 @@
         display: none;
     }
 }
+
+/* 4 compartiments en haut, 3 en bas, sur toute la largeur */
+.grille-cv{grid-template-columns:repeat(12,1fr);padding:18px 2vw;text-align:left}
+.grille-cv article{grid-column:span 3;position:relative}
+.grille-cv article.large{grid-column:1/-1}
+.grille-cv article:nth-of-type(n+6){grid-column:span 4}
+.grille-cv h2{padding-right:80px;min-height:60px}
+
+/* Icône ronde dans le coin, balancement léger */
+.icone{position:absolute;top:10px;right:12px;width:72px;height:72px;padding:6px;border-radius:50%;object-fit:contain;background:#fff;border:3px solid #0fb5ae;transform-origin:top center;animation:cloche 4s ease-in-out infinite}
+@keyframes cloche{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+
+@media (max-width:1024px){
+  .grille-cv article,.grille-cv article:nth-of-type(n+6){grid-column:span 6}
+  .grille-cv article.large,.grille-cv article:last-of-type{grid-column:1/-1}
+}
+@media (max-width:600px){
+  .grille-cv article,.grille-cv article:nth-of-type(n+6){grid-column:1/-1}
+  .icone{width:60px;height:60px}
+}
+@media (prefers-reduced-motion:reduce){.icone{animation:none}}
